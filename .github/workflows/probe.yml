@@ -5,3 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - run: echo hello from probe
+  mac:
+    runs-on: macos-15
+    steps:
+      - run: sw_vers; xcodebuild -version
